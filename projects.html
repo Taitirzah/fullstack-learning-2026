@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tai | Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #222;
+      background-color: #f4f6f8;
+    }
+    nav {
+      background-color: #1f3b57;
+      padding: 16px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 24px;
+      background-color: white;
+      border-radius: 8px;
+    }
+    h1, h2, h3 {
+      color: #1f3b57;
+    }
+    .project {
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    a {
+      color: #1f5f99;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h1>Projects</h1>
+
+    <h2>Web Development Projects</h2>
+    <p>Here are my GitHub repositories from my full-stack development studies.</p>
+
+    <div class="project">
+      <h3>Full-Stack Learning 2026</h3>
+      <p>My MIT xPRO Full Stack coursework for Fall 2026, including this portfolio website built with HTML, CSS, and GitHub Pages.</p>
+      <p><a href="https://github.com/Taitirzah/fullstack-learning-2026">View the repository on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Full-Stack Learning</h3>
+      <p>Earlier full-stack coursework, including HTML and CSS pages and styling practice.</p>
+      <p><a href="https://github.com/Taitirzah/fullstack-learning">View the repository on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>JavaScript Learning</h3>
+      <p>A repository for JavaScript practice from my full-stack development program.</p>
+      <p><a href="https://github.com/Taitirzah/javascript-learning">View the repository on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Boston City Data</h3>
+      <p>A project repository that works with data about the city of Boston.</p>
+      <p><a href="https://github.com/Taitirzah/boston-city-data">View the repository on GitHub</a></p>
+    </div>
+
+    <h2>RStudio and Data Science Projects</h2>
+    <p>These projects come from my Master of Science in Data Science at the University of Phoenix.</p>
+
+    <div class="project">
+      <h3>Decision Tree for Customer Loyalty Segmentation</h3>
+      <p>In DSC 550 Data Mining, I used RStudio and the <code>rpart.plot()</code> function to visualize a decision tree that classifies customers into Bronze, Silver, and Gold loyalty groups. The first split used the number of transactions, with a threshold of 29. Later splits used contacts or complaints, consecutive months of transactions, account months, returns, and loyalty program membership. The plot showed which factors mattered most for customer loyalty.</p>
+      <p><strong>Tools:</strong> R, RStudio, rpart</p>
+    </div>
+
+    <div class="project">
+      <h3>Random Forest for Customer Churn Prediction</h3>
+      <p>In DSC 550 Data Mining, I worked with an RStudio example that uses a random forest model to predict customer churn. The workflow loads the data, splits it into training and test sets, trains the model with the <code>randomForest</code> package, checks the results with a confusion matrix from the <code>caret</code> package, and plots which variables were most important.</p>
+      <p><strong>Tools:</strong> R, RStudio, randomForest, caret</p>
+    </div>
+
+    <div class="project">
+      <h3>Neural Network for Handwritten Digit Recognition</h3>
+      <p>In DSC 550 Data Mining, I worked with an RStudio example that uses the <code>keras</code> package to build a neural network that recognizes handwritten digits from the MNIST dataset. The workflow prepares the image data, builds the model, and trains it to classify digits from 0 to 9.</p>
+      <p><strong>Tools:</strong> R, RStudio, keras</p>
+    </div>
+
+    <div class="project">
+      <h3>Capstone Project: AWS-Powered Data Lake &amp; Analytics Solution</h3>
+      <p>For my data science capstone, I designed a cloud-based analytics pipeline using Amazon S3, AWS Glue, Amazon Athena, and Amazon QuickSight. I compared real-time processing with Amazon Kinesis and batch processing with Amazon EMR, and I used AWS Lake Formation for data governance. Automated ETL workflows with AWS Glue reduced data processing time by 40%, and interactive QuickSight dashboards gave stakeholders real-time insights.</p>
+      <p><strong>Tools:</strong> AWS, Amazon S3, Amazon Redshift, AWS Glue, Amazon EMR, Amazon Kinesis, Amazon QuickSight, AWS IAM, AWS Lake Formation</p>
+    </div>
+
+    <p><a href="https://github.com/Taitirzah">See all of my repositories on GitHub</a></p>
+  </main>
+</body>
+</html>
